@@ -1,0 +1,10 @@
+/* MUI's CssBaseline handles the reset; keep this file minimal so it never
+   overrides component styles. */
+html,
+body {
+  min-height: 100%;
+}
+
+a {
+  color: inherit;
+}
