@@ -41,6 +41,8 @@ npm run dev                   # http://localhost:3000
 
 No `SUPABASE_DB_URL`? Paste `supabase/migrations/20261218000000_init.sql` into the Supabase SQL Editor and run it instead of `db:push`.
 
+# DB Schema
+![alt text](docs/images/{23BD1AF9-BF25-4DBB-BB40-FAD8AC4AC3C6}.png)
 Two setup traps:
 - Use the **Session pooler** connection string (Supabase → Connect). The direct `db.<ref>.supabase.co` host is IPv6-only and fails on networks without IPv6.
 - The Supabase CLI parses `.env` strictly: every line must be `KEY=value` or a `#` comment. A stray line without `=` stops `db:push` with "failed to parse environment file".
